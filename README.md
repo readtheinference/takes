@@ -3,6 +3,7 @@ The Inference: original takes on what is trending in AI and developer tools.
 
 ## Takes
 
+- [How to See and Delete What ChatGPT Remembers About You](2026/12/see-and-delete-what-chatgpt-remembers.md) · Deleting a ChatGPT chat does not delete its saved memories, so check both.
 - [AI Attackers Hit Staging Sites First: The One Check to Run](2026/12/ai-attackers-hit-staging-sites-first.md) · Cloudflare says AI-driven attackers focus on staging and test sites, so list every subdomain and put a login on anything not production.
 - [Altman Wants to Cap How Smart AI Gets. Who Sets the Line?](2026/12/altman-ai-cap-who-sets-line.md) · Altman's proposed federal agency would cap AI relative to people, but the plan names no companies, threshold or test.
 - [Is Anthropic's Rattle New? The 5.8% Claim, Fact-Checked](2026/12/anthropic-rattle-new-claim-fact-checked.md) · The 5.8% net-new figure is disputed; the proof chain is worth studying.
