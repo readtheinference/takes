@@ -3,6 +3,7 @@ The Inference: original takes on what is trending in AI and developer tools.
 
 ## Takes
 
+- [How to Check if an AI Silently Edited Your Training Data](2026/12/check-if-ai-silently-edited-training-data.md) · Compare row counts, field lengths, empties and samples before and after an AI edit.
 - [How to Check if Codex Will Write MIDI Again (Dec 2026)](2026/12/check-if-codex-will-write-midi.md) · Users report Codex refusing to write MIDI since Dec 23, and some say it works again, so test your setup.
 - [How to See and Delete What ChatGPT Remembers About You](2026/12/see-and-delete-what-chatgpt-remembers.md) · Deleting a ChatGPT chat does not delete its saved memories, so check both.
 - [AI Attackers Hit Staging Sites First: The One Check to Run](2026/12/ai-attackers-hit-staging-sites-first.md) · Cloudflare says AI-driven attackers focus on staging and test sites, so list every subdomain and put a login on anything not production.
