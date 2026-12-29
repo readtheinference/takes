@@ -3,6 +3,7 @@ The Inference: original takes on what is trending in AI and developer tools.
 
 ## Takes
 
+- [Catch Illegal Chess Moves From Claude or ChatGPT in Python](2026/12/catch-illegal-chess-moves-from-claude.md) · A language model's chess move needs a rules-engine check, as Fable 5.2 tried illegal moves in all five games.
 - [Claude ID verification for security work: the full trade](2026/12/claude-id-verification-for-security-work.md) · Individuals can only get Defense Access, which needs a physical photo ID, maybe a live selfie held by Persona, and required data retention.
 - [FaceStealer: How to Spot a Fake Zoom Call Before You Click](2026/12/facestealer-spot-fake-zoom-call-before-click.md) · The FBI says FaceStealer took over $400 million in crypto with fake calls whose fix is malware.
 - [How to Check if an AI Silently Edited Your Training Data](2026/12/check-if-ai-silently-edited-training-data.md) · Compare row counts, field lengths, empties and samples before and after an AI edit.
